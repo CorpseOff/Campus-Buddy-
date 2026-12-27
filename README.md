@@ -37,8 +37,8 @@ After editing the JSON or CSV files, regenerate `web-demo/data.js`, which the br
 ## Credits
 
 - Credit to [@ev1lrag3d](https://github.com/ev1lrag3d)
-- Project contributors: **Neeti** and **Aditi**
+- Project contributors:  **Neeti** and **Aditi**
 
 ## License
 
-The code is released under the [MIT License](LICENSE). The school name, logo and school information belong to Aadharshila School and are not covered by it.
+The code is released under  [MIT License](LICENSE). The school name, logo and school information belong to Aadharshila School and are not covered by it.
